@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth fonts + layout helpers */
+html, body, #root { height: 100%; }
+body { @apply antialiased text-gray-800; }
+
+.container-tight { @apply max-w-6xl mx-auto px-4; }
+.card { @apply bg-white rounded-2xl shadow-card border border-gray-100; }
+.card-pad { @apply p-4 md:p-6; }
+.badge { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium; }
+.badge-green { @apply bg-green-100 text-green-700; }
+.badge-gray { @apply bg-gray-100 text-gray-700; }
+.badge-blue { @apply bg-blue-100 text-blue-700; }
+.badge-red { @apply bg-red-100 text-red-700; }
+.badge-amber { @apply bg-amber-100 text-amber-700; }

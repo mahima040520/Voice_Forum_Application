@@ -1,0 +1,1 @@
+Add example images named pothole.png and garbage.png in this folder. Two small placeholder PNGs are included in the zip automatically.

@@ -1,0 +1,22 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL") // in .env
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Complaint {
+  id            Int      @id @default(autoincrement())
+  title         String
+  description   String
+  category      String
+  contactNumber String?   // optional field
+  latitude      Float?    // optional field
+  longitude     Float?    // optional field
+  imageUrl      String?
+  audioUrl      String?
+  createdAt     DateTime @default(now())
+  status        String   @default("Pending")
+}
